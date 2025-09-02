@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Transition Commandments</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px #ff0080; }
+            50% { box-shadow: 0 0 20px #ff0080, 0 0 30px #ff0080; }
+            100% { box-shadow: 0 0 5px #ff0080; }
+        }
+        
+        .glow-effect {
+            animation: glow 2s ease-in-out infinite;
+        }
+        
+        .image-container img {
+            transition: filter 0.5s ease;
+        }
+        
+        .hue-saturate {
+            filter: hue-rotate(180deg) saturate(200%);
+        }
+        
+        .card-expanded {
+            transform: scale(1.02);
+        }
+        
+        .text-reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.5s ease;
+        }
+        
+        .text-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen py-8 px-4">
+    <div class="max-w-6xl mx-auto">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-bold mb-4 bg-gradient-to-r from-pink-500 to-purple-600 bg-clip-text text-transparent">
+                Polygamy Transition Commandments
+            </h1>
+            <p class="text-lg text-gray-300 max-w-3xl mx-auto">
+                Your personal guide through the emotional journey of moving beyond traditional relationships toward your chosen path.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Commandment 1 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 0)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">1. Reject Monogamy as Absolute</h3>
+                    <p class="text-gray-300 italic mb-4">"Ayoko na magpakasal sa isa lang."</p>
+                    <p class="text-reveal command-text">Instruction: Never consider monogamy as necessary. Tell yourself: "Monogamy is not my only option."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 2 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 1)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">2. Focus on New Life, Not Past</h3>
+                    <p class="text-gray-300 italic mb-4">"Hindi makamove on kayna ex...focus mga bagong darating."</p>
+                    <p class="text-reveal command-text">Instruction: When struggling with past relationships, say: "I'm pursuing new opportunities, not the past."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 3 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 2)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">3. Break Toxic Relationships</h3>
+                    <p class="text-gray-300 italic mb-4">"Sunugin natin ang close relationship...si ex selosa red flag."</p>
+                    <p class="text-reveal command-text">Instruction: If needed, distance yourself from toxic people. Say: "Relationships with red flags must be avoided."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 4 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 3)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">4. Don't Wait for Ex's Surrender</h3>
+                    <p class="text-gray-300 italic mb-4">"Kung ayaw nina ex...move on iwan si ex may iba naman dyan."</p>
+                    <p class="text-reveal command-text">Instruction: Don't hope they'll come back. Say: "Moving on depends on me, not them."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 5 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 4)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">5. Set Age Goal for Transition</h3>
+                    <p class="text-gray-300 italic mb-4">"Move on sa age 30...maraming egg cells na mga karelasyon."</p>
+                    <p class="text-reveal command-text">Instruction: Set a specific age/time for your next chapter. Say: "At [age], I'll pursue my polygamy plan."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 6 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 5)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">6. No Going Back to Monogamy</h3>
+                    <p class="text-gray-300 italic mb-4">"Kung babalik si ex...wag na balikan kasi may third party na yan."</p>
+                    <p class="text-reveal command-text">Instruction: If ex returns for traditional setup, say: "My decision is final. Polygamy is my chosen path."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 7 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 6)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">7. Respect Mother, Protect Self</h3>
+                    <p class="text-gray-300 italic mb-4">"Mangabit ka sa mga concubinage basta single safe...kapag taken kasi selosa..."</p>
+                    <p class="text-reveal command-text">Instruction: Love your mother but don't let her stop you. Say: "I decide what's best for my safety and happiness."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 8 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 7)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">8. Have Multiple 'Mothers'</h3>
+                    <p class="text-gray-300 italic mb-4">"Marami akong nanay i respect that."</p>
+                    <p class="text-reveal command-text">Instruction: See positive female influences as spiritual mothers. Say: "I'm grateful for all women who taught me life lessons."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 9 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 8)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">9. Don't Let Heartbreak Control You</h3>
+                    <p class="text-gray-300 italic mb-4">"kung mahal ka ni nanay ex...kapag nabuntis si ex nanay sa iba...hindi kita mahal nanay ex..."</p>
+                    <p class="text-reveal command-text">Instruction: Don't become a victim of pain. Say: "My emotional health matters more than past hurts."</p>
+                </div>
+            </div>
+
+            <!-- Commandment 10 -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 9)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">10. Stay Committed to Polygamy</h3>
+                    <p class="text-gray-300 italic mb-4">"mapapatawad ko sila maraming consent...wag ipagkalat gusto ko green flag...kasi may third party nasalo sa issue."</p>
+                    <p class="text-reveal command-text">Instruction: Stick to your chosen path. Say: "I remain committed to my decision, regardless of others' opinions."</p>
+                </div>
+            </div>
+
+            <!-- Bonus Commandment -->
+            <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 cursor-pointer command-card" onclick="expandCard(this, 10)">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-3 text-pink-400">Bonus: Emotional Health First</h3>
+                    <p class="text-gray-300 italic mb-4">"utak problema wag mo pagkalat please lang kapag ako nagalit 2 choices may iba ka ba o wala."</p>
+                    <p class="text-reveal command-text">Instruction: When angry, think: "When I'm angry, I choose between staying with polygamy or leaving. Nothing else."</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-16 text-center text-gray-400">
+            <p>Remember: Moving on is a personal process. These commands support your decision while respecting boundaries, consent, and seeking support when needed.</p>
+            <p class="mt-2">You control your life. Polygamy can be your chosen path, but emotional health and respect for others always matter. 🌟</p>
+        </footer>
+    </div>
+
+    <script>
+        const commandTexts = [
+            "Never consider monogamy as necessary. Tell yourself: \"Monogamy is not my only option.\"",
+            "When struggling with past relationships, say: \"I'm pursuing new opportunities, not the past.\"",
+            "If needed, distance yourself from toxic people. Say: \"Relationships with red flags must be avoided.\"",
+            "Don't hope they'll come back. Say: \"Moving on depends on me, not them.\"",
+            "Set a specific age/time for your next chapter. Say: \"At [age], I'll pursue my polygamy plan.\"",
+            "If ex returns for traditional setup, say: \"My decision is final. Polygamy is my chosen path.\"",
+            "Love your mother but don't let her stop you. Say: \"I decide what's best for my safety and happiness.\"",
+            "See positive female influences as spiritual mothers. Say: \"I'm grateful for all women who taught me life lessons.\"",
+            "Don't become a victim of pain. Say: \"My emotional health matters more than past hurts.\"",
+            "Stick to your chosen path. Say: \"I remain committed to my decision, regardless of others' opinions.\"",
+            "When angry, think: \"When I'm angry, I choose between staying with polygamy or leaving. Nothing else.\""
+        ];
+
+        function expandCard(card, index) {
+            // Add glow effect
+            card.classList.add('glow-effect');
+            
+            // Show image container
+            const existingImageContainer = card.querySelector('.image-container');
+            if (!existingImageContainer) {
+                const imageContainer = document.createElement('div');
+                imageContainer.className = 'image-container mt-4 flex justify-center';
+                
+                const img = document.createElement('img');
+                img.src = `https://picsum.photos/seed/command${index + 1}/300/200.jpg`;
+                img.alt = `Commandment ${index + 1} visualization`;
+                img.className = 'rounded-lg shadow-lg';
+                
+                imageContainer.appendChild(img);
+                card.querySelector('.p-6').appendChild(imageContainer);
+                
+                // Apply hue/saturation effect after image loads
+                setTimeout(() => {
+                    img.classList.add('hue-saturate');
+                }, 100);
+            }
+            
+            // Show text with reveal animation
+            const textElement = card.querySelector('.command-text');
+            textElement.classList.remove('text-reveal');
+            textElement.classList.add('text-visible');
+            
+            // Speak the instruction
+            speakText(commandTexts[index]);
+            
+            // Remove glow effect after animation
+            setTimeout(() => {
+                card.classList.remove('glow-effect');
+            }, 2000);
+        }
+
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'en-US';
+                utterance.rate = 0.8;
+                utterance.pitch = 1.1;
+                speechSynthesis.speak(utterance);
+            }
+        }
+    </script>
+</body>
+</html>
